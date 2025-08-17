@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Courses</title>
+        <link rel="stylesheet" href="course.css">
+      </head>
+      
+<body>
+    <label>Cource:</label>
+    <input type="text" id="course-value" ><br>
+    <label>Branch:</label>
+    <input type="text" id="branch-value" ><br>
+    <label>Semister:</label>
+    <input type="number" id="sem-value" ><br>
+    <label>No of hours per day:</label>
+    <input type="number" id="hrs-value" ><br>
+    <label>No of working days:</label>
+    <input type="number" id="days" ><br>
+    <label>Number of Subjects:</label>
+    <input type="number" id="numSubjects" placeholder="Enter no of subjects" min="0"><br>
+
+    <label>Number of Labs:</label>
+    <input type="number" id="numLabs" placeholder="Enter no of labs" min="0"><br>
+
+    <button onclick="createTable()">Create Table</button>
+
+    <div id="subjectTable"></div>
+    <script src="course.js" ></script>
+</body>
+</html>

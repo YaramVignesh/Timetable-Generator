@@ -1,0 +1,33 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.btn-box{
+    display: flex;
+    gap: 145px;
+}
+
+.btn {
+    background-color: rgb(230, 243, 255);
+    padding: 20px 30px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background 0.5s ease;
+
+}
+.btn:hover {
+    background-color: rgb(54, 54, 54);
+    color:  whitesmoke;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+

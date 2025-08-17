@@ -1,0 +1,50 @@
+.table-style {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+  }
+  
+  .table-style th,
+  .table-style td {
+    border: 1px solid #999;
+    padding: 10px;
+    text-align: center;
+  }
+  
+  .table-style th {
+    background-color: #f4f4f4;
+    font-weight: bold;
+  }
+  
+  .input-style {
+    width: 90%;
+    padding: 6px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+input[type="text"], 
+input[type="number"] {
+  width: 90%;
+  padding: 8px;
+  margin: 5px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+input[type="submit"], 
+button {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  margin-top: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover, 
+button:hover {
+  background-color: #45a049;
+}
